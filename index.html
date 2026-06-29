@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do Web App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+
+            <div class="logo">
+                <i class="fa-solid fa-list-check"></i>
+                <h2>TaskFlow</h2>
+            </div>
+
+            <p>Stay organized. Stay productive.</p>
+
+        </header>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3 id="totalTasks">0</h3>
+                <span>Total Tasks</span>
+            </div>
+
+            <div class="card">
+                <h3 id="completedTasks">0</h3>
+                <span>Completed</span>
+            </div>
+
+            <div class="card">
+                <h3 id="pendingTasks">0</h3>
+                <span>Pending</span>
+            </div>
+
+        </section>
+
+        <!-- Search -->
+
+        <div class="search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchTask"
+                placeholder="Search task...">
+
+        </div>
+
+        <!-- Add Task -->
+
+        <section class="todo-box">
+
+            <div class="input-group">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter task title">
+
+            </div>
+
+            <div class="row">
+
+                <input
+                    type="date"
+                    id="taskDate">
+
+                <input
+                    type="time"
+                    id="taskTime">
+
+            </div>
+
+            <button id="addTaskBtn">
+
+                <i class="fa-solid fa-plus"></i>
+
+                Add Task
+
+            </button>
+
+        </section>
+
+        <!-- Task List -->
+
+        <section class="task-section">
+
+            <div class="task-header">
+
+                <h2>My Tasks</h2>
+
+                <button id="clearCompleted">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                    Clear Completed
+
+                </button>
+
+            </div>
+
+            <ul id="taskList">
+
+                <!-- JavaScript Generates Tasks -->
+
+            </ul>
+
+        </section>
+
+    </div>
+
+    <!-- Edit Modal -->
+
+    <div class="modal" id="editModal">
+
+        <div class="modal-content">
+
+            <h2>Edit Task</h2>
+
+            <input
+                type="text"
+                id="editInput">
+
+            <input
+                type="date"
+                id="editDate">
+
+            <input
+                type="time"
+                id="editTime">
+
+            <div class="modal-buttons">
+
+                <button id="saveEdit">
+
+                    Save
+
+                </button>
+
+                <button id="cancelEdit">
+
+                    Cancel
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
